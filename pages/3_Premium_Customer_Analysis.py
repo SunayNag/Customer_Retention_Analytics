@@ -34,7 +34,7 @@ balance_threshold = df["Balance"].quantile(0.75)
 
 df["High-Risk Premium"] = np.where(
     (df["Balance"] > balance_threshold) &
-    (df["IsActiveMember"] == 1) &
+    (df["IsActiveMember"] == 0) &
     (df["Exited"] == 0),
     1,
     0
